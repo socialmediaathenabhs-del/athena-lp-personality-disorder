@@ -4,11 +4,11 @@ import vector from '../assets/Depression/vector_treatments.png';
 import innerBg from '../assets/Depression/treatments_innerBg.png';
 import left_leaf from '../assets/Depression/left_leaf.png';
 import right_leaf from '../assets/Depression/right_leaf.png';
-import des_img from '../assets/Depression/treatment_img1.png';
+import img1 from '../assets/Depression/treatment_1.png';
 import helpAndsupport from '../assets/Depression/treatment_img1.png';
-import specialCare from '../assets/Depression/treatment_img1.png';
-import professionalHelp from '../assets/Depression/treatment_img1.png';
-import physicalActivity from '../assets/Depression/treatment_img1.png';
+import img4 from '../assets/Depression/treatment_4.png';
+import img3 from '../assets/Depression/treatment_3.png';
+import img2 from '../assets/Depression/treatment_2.png';
 
 // import mobileBg from '../assets/Depression/innerBG_mobile.png';
 
@@ -21,7 +21,7 @@ const tabData = {
   </>,
     
     image: {
-      src: des_img,
+      src: img1,
       alt: "Therapy session image showing three people smiling and talking in a cozy room with natural light",
     },
     content: [
@@ -31,38 +31,31 @@ const tabData = {
   lifestyle: {
     label: <>Compulsive Obsessive <br/>Disorder</>,
     image: {
-      src: physicalActivity,
+      src: img2,
       alt: "Image representing lifestyle changes such as exercise, diet, and sleep",
     },
     content: [
-      { title: "Exercise:", text: "Regular physical activity can help reduce symptoms." },
-      { title: "Diet:", text: "Eating a balanced diet can improve mood and energy levels." },
-      { title: "Sleep:", text: "Ensuring adequate rest is crucial for mental health." },
+      { title: "A personality", text: " disorder characterized by a pervasive pattern of preoccupation with orderliness, perfectionism." },
     ],
   },
   professional: {
     label: <>Borderline Personality <br/>Disorder</>,
     image: {
-      src: professionalHelp,
+      src: img3,
       alt: "Image showing a professional counselor or therapist in session",
     },
     content: [
-      { title: "Psychiatrists:", text: "Comprehensive care involves addressing both depression and anxiety symptoms." },
-      { title: "Psychologists:", text: "For therapy and counselling, look for the best psychologist for depression and anxiety." },
-      { title: "Counselors:", text: "Offer support and guidance for mental health." },
-      { title: "Support Groups:", text: "Peer support for shared experiences." },
+      { title: "A condition", text: " marked by intense and unstable relationships, self-image, and emotions. Individuals with BPD often exhibit impulsive behavior, have a strong fear of abandonment, and struggle with self-identity. They may also engage in self-harming behaviors and experience chronic feelings of emptiness. " },
     ],
   },
   specialized: {
     label: <>Dissociative Identity <br/> Disorder</>,
     image: {
-      src: specialCare,
+      src: img4,
       alt: "Image representing specialized care such as hospital or clinic",
     },
     content: [
-      { title: "Postpartum Depression:", text: "If you're facing symptoms, seek immediate care. Early treatment can make a big difference." },
-      { title: "Clinical Depression:", text: "Also known as MDD, it needs professional help. Consult the best depression or psychiatric doctor in Delhi." },
-      { title: "Persistent Depression:", text: "A long-term condition requiring ongoing care and management." },
+      { title: "Formerly known", text: " as Multiple Personality Disorder, DID is a complex dissociative disorder where an individual experiences two or more distinct identities or personality states. These identities may have their own unique behaviors, memories, and preferences. DID is often associated with a history of trauma or abuse." },
     ],
   },
   // help: {
@@ -105,7 +98,7 @@ const TreatmentsForDepression = () => {
       if (window.innerWidth < 640) {
         setBgSize('260px 800px'); // mobile size
       } else {
-        setBgSize('1050px 570px'); // default size
+        setBgSize('1050px 645px'); // default size
       }
     };
 
@@ -126,60 +119,27 @@ const TreatmentsForDepression = () => {
       key: 'narcissistic personality disorder',
       title: 'Narcissistic Personality Disorder',
       content: (
-        <ul className="list-disc pl-5 space-y-1">
-          <li>
-            <span className="font-semibold text-gray-300">Cognitive Behavioral Therapy (CBT)</span>:Focuses on changing negative thought patterns.
-          </li>
-          <li>
-            <span className="font-semibold text-gray-300">Interpersonal Therapy (IPT)</span>: Addresses interpersonal issues contributing to depression.
-          </li>
-          <li>
-            <span className="font-semibold text-gray-300">Psychodynamic Therapy</span>: Explores unconscious processes and past experiences.
-          </li>
-          <li>
-            <span className="font-semibold text-gray-300">Group Therapy</span>: Provides support from others experiencing similar issues.
-          </li>
-          <li>
-            <span className="font-semibold text-gray-300">Postpartum Therapist</span>: Specialized in treating postpartum depression.
-          </li>
-        </ul>
+       <p>
+Characterized by an exaggerated sense of self-importance, a constant need for admiration, and a lack of empathy for others. Individuals with NPD often exhibit grandiose behavior, an excessive sense of entitlement, and a preoccupation with fantasies of unlimited success or power.
+       </p>
       ),
     },
     {
       key: 'compulsive obsessive disorder',
       title: 'Compulsive Obsessive Disorder',
       content: (
-        <ul className="list-disc pl-5 space-y-1">
-          <li>
-            <span className="font-semibold text-gray-300">Exercise</span>: Regular physical activity can help reduce symptoms.
-          </li>
-          <li>
-            <span className="font-semibold text-gray-300">Diet</span>: Eating a balanced diet can improve mood and energy levels.
-          </li>
-          <li>
-            <span className="font-semibold text-gray-300">Sleep</span>: Ensuring adequate rest is crucial for mental health.
-          </li>
-        </ul>
+        <p>
+          A personality disorder characterized by a pervasive pattern of preoccupation with orderliness, perfectionism.
+        </p>
       ),
     },
     {
       key: 'borderline personality disorder',
       title: 'Borderline Personality Disorder',
       content: (
-        <ul className="list-disc pl-5 space-y-1">
-          <li>
-            <span className="font-semibold text-gray-300">Psychiatrists</span>: Comprehensive care involves addressing both depression and anxiety symptoms.
-          </li>
-          <li>
-            <span className="font-semibold text-gray-300">Psychologists</span>: For therapy and counselling, look for the best psychologist for depression and anxiety.
-          </li>
-          <li>
-            <span className="font-semibold text-gray-300">Counselors</span>: Offer support and guidance for mental health.
-          </li>
-          <li>
-            <span className="font-semibold text-gray-300">Support Groups</span>:  Peer support for shared experiences.
-          </li>
-        </ul>
+<p>
+A condition marked by intense and unstable relationships, self-image, and emotions. Individuals with BPD often exhibit impulsive behavior, have a strong fear of abandonment, and struggle with self-identity. They may also engage in self-harming behaviors and experience chronic feelings of emptiness.
+</p>         
       
       ),
     },
@@ -187,17 +147,9 @@ const TreatmentsForDepression = () => {
       key: 'dissociative identity  disorder',
       title: 'Dissociative Identity Disorder',
       content: (
-        <ul className="list-disc pl-5 space-y-1">
-          <li>
-            <span className="font-semibold text-gray-300">Postpartum Depression</span>:  If you're facing symptoms, seek immediate care. Early treatment can make a big difference.
-          </li>
-          <li>
-            <span className="font-semibold text-gray-300">Clinical Depression</span>: Also known as MDD, it needs professional help. Consult the best depression or psychiatric doctor in Delhi.
-          </li>
-          <li>
-            <span className="font-semibold text-gray-300">Persistent Depression</span>: A long-term condition requiring ongoing care and management.
-          </li>
-        </ul>
+        <p>
+        Formerly known as Multiple Personality Disorder, DID is a complex dissociative disorder where an individual experiences two or more distinct identities or personality states. These identities may have their own unique behaviors, memories, and preferences. DID is often associated with a history of trauma or abuse.
+       </p>
       ),
     },
     // {
@@ -217,15 +169,15 @@ const TreatmentsForDepression = () => {
     //     </ul>
     //   ),
     // },
-    {
-      key: 'readmore',
-      title: 'Read More',
-      content: (
-        <p>
-          For more info, consult medical websites or speak with a healthcare professional.
-        </p>
-      ),
-    },
+    // {
+    //   key: 'readmore',
+    //   title: 'Read More',
+    //   content: (
+    //     <p>
+    //       For more info, consult medical websites or speak with a healthcare professional.
+    //     </p>
+    //   ),
+    // },
   ];
 
   return (
@@ -245,10 +197,10 @@ const TreatmentsForDepression = () => {
           }
         >
           <div className="px-6 py-10 sm:px-10 sm:py-10">
-            <h1 className="text-white font-extrabold text-[26px] sm:text-[32px] md:text-[36px] leading-tight text-center">
+            <h1 className="uppercase text-white font-extrabold text-[26px] sm:text-[32px] md:text-[44px] leading-tight text-center">
             Treatments For borderline personality disorder
             </h1>
-            <p className="text-white text-center mt-3 max-w-[600px] mx-auto text-[14px] sm:text-[15px] md:text-[16px]">
+            <p className="text-white text-center mt-3 max-w-[900px] mx-auto text-[14px] sm:text-[15px] md:text-[16px]">
             Personality disorders encompass a range of mental health conditions characterized by long-standing patterns of behavior, cognition, and inner experiences that deviate from societal norms.
             </p>
 
@@ -392,7 +344,7 @@ const TreatmentsForDepression = () => {
       <img
         src={vector}
         alt="Gradient divider"
-        className="w-full absolute top-134 left-20"
+        className="w-full absolute top-153 left-20"
       />
     </div>
   );
