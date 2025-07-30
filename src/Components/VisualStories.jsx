@@ -6,16 +6,16 @@ import vector from '../assets/Depression/vector_faq.png';
 
 const videos = [
   {
-    id: "jideGO38OsU?si=bgO8bIWEUoKK3nlU",
-    description: "A severe Depressive episode patient shares her story of recovery",
+    id: "jideGO38OsU",
+    description: "A Severe Depressive Episode patient shares her story of recovery.",
   },
   {
-    id: "GM0miuOrZr0?si=OEDflPHwGuMVssOR",
-    description: "An OCD & Depression patient shares her story of recovery",
+    id: "0hXKHCJqiO8",
+    description: "Satisfaction with Severe Depressive Disorder – Patient’s Review on Treatment. ",
   },
   {
-    id: "kzyFqInTf-4?si=hH6NJgG_OAKOWjh0",
-    description: "Top 10 Tools Every Product Designer Should Master",
+    id: "BKhbdZUId7Q?",
+    description: "Mania without Psychotic Symptoms - Patient Feedback on Treatment.",
   },
 ];
 
